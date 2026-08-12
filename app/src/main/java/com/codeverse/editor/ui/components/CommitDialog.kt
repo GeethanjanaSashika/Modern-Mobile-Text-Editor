@@ -1,3 +1,4 @@
+// Member 3 Contribution: Version Commit Dialog Interface
 package com.codeverse.editor.ui.components
 
 import androidx.compose.foundation.layout.*
