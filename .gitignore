@@ -1,0 +1,12 @@
+# Gradle & Build caches
+.gradle/
+build/
+app/build/
+*.apk
+*.aar
+
+# IDE files
+.idea/
+*.iml
+local.properties
+.DS_Store
