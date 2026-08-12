@@ -1,3 +1,4 @@
+// Member 3 Contribution: Delta Version Entity Model
 package com.codeverse.editor.data
 
 import androidx.room.Entity

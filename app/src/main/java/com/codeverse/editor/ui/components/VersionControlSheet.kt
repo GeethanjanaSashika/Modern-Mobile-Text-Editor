@@ -1,3 +1,4 @@
+// Member 3 Contribution: Version History Timeline & Commit Sheet
 package com.codeverse.editor.ui.components
 
 import androidx.compose.foundation.background

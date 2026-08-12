@@ -1,3 +1,4 @@
+// Member 3 Contribution: Fault Tolerance & Periodic Crash Recovery Manager
 package com.codeverse.editor.core
 
 import android.content.Context

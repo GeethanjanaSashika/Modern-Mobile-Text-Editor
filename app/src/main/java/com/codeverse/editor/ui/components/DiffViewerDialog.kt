@@ -1,3 +1,4 @@
+// Member 3 Contribution: Line-by-Line Structural Diff Inspector & Rollback
 package com.codeverse.editor.ui.components
 
 import androidx.compose.foundation.background
